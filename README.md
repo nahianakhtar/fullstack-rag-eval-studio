@@ -1,5 +1,7 @@
 # fullstack-rag-eval-studio
 
+**Author:** **NAHIAN AKHTAR** · Senior AI Systems & QA Automation Engineer (New York, NY) · [nahianakhtar.github.io](https://nahianakhtar.github.io/)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-22%2B%20ESM-brightgreen.svg)](package.json)
 [![TypeScript](https://img.shields.io/badge/Types-Strict%20.d.ts-blue.svg)](src/index.d.ts)
